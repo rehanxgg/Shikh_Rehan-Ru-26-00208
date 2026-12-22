@@ -1,0 +1,19 @@
+{
+  "name": "Sheikh Rehan",
+  "intro": "A student who enjoys learning web development and creating simple, useful digital experiences.",
+  "about": "I am a motivated student interested in technology, teamwork and continuous learning. I am building my skills through practical projects.",
+  "email": "student@example.com",
+  "education": [
+    {
+      "course": "Your Course",
+      "institution": "Rungta International Skills University, Bhilai",
+      "period": "2026 \u2013 Present"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Responsive Web Design"
+  ]
+}
